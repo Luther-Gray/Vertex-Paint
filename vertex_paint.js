@@ -136,7 +136,7 @@
         selectFace: false,
         transformerMode: "hidden",
         allowed_view_modes: ["textured", "solid", "material", "wireframe"],
-        modes: ["edit", "paint"],
+        modes: ["paint"],
 
         brush: {
           size: true,
@@ -193,7 +193,7 @@
         selectFace: true,
         transformerMode: "hidden",
         allowed_view_modes: ["textured", "solid", "material", "wireframe"],
-        modes: ["edit", "paint"],
+        modes: ["paint"],
 
         brush: {
           opacity: true,
@@ -240,7 +240,7 @@
         selectFace: false,
         transformerMode: "hidden",
         allowed_view_modes: ["textured", "solid", "material", "wireframe"],
-        modes: ["edit", "paint"],
+        modes: ["paint"],
 
         brush: {
           size: true,
@@ -974,6 +974,7 @@
   }
 
   function _isVertexPaintToolActive() {
+    if (typeof Modes !== "undefined" && !Modes.paint) return false;
     return (
       typeof Toolbox !== "undefined" &&
       Toolbox.selected &&
