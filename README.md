@@ -2,9 +2,6 @@
 ![alt text](./images/vertexPaintIcon.png)
 Vertex Paint is a **VIBE CODED** Blockbench Plugin that finally delivers the missing feature of, well, Vertex Painting. It features everything from brush sizes, opacity, and multi-vertex coloring!
 
-# REMEMBER - THIS IS VIBE CODED
-Don't use this on projects you really care about. (I will though lol)
-
 # Tools
 Vertex Paint comes with three dedicated tools and viewport controls:
 
